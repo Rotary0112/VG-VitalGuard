@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.expo-shared/
+android/.gradle/
+android/app/build/
+android/build/
+dist/
+web-build/
+
+*.log
+*.db
+.env
